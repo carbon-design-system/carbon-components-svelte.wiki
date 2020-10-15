@@ -2,7 +2,9 @@ Welcome to the carbon-components-svelte wiki!
 
 ## Documentation site
 
-Short link: [ibm.biz/carbon-svelte](http://ibm.biz/carbon-svelte)
+The component documentation website is deployed to Vercel.
+
+We use a short link ([ibm.biz/carbon-svelte](http://ibm.biz/carbon-svelte)) to redirect to the Vercel generated URLs. Prefer using the short link as the end URL may change.
 
 The short link currently redirects to [carbon-svelte.vercel.app](https://carbon-svelte.vercel.app)
 
